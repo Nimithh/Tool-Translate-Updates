@@ -1,14 +1,14 @@
 {
-  "version": "1.0.9",
+  "version": "1.0.9.1",
   "minimum": "0",
   "contact": "@chhannnimith",
-  "notes_km": "ពេល AI បកប្រែជារឿងមិនបានគ្រប់បន្ទាត់ ហើយ Google ជួយបកប្រែជំនួស កម្មវិធីនឹងប្រាប់អ្នកថាប៉ុន្មានបន្ទាត់ និងមូលហេតុ។ ចុច «បកប្រែ» ម្តងទៀតពេលក្រោយ ដើម្បីបកប្រែតែបន្ទាត់ទាំងនោះឡើងវិញជារឿង។ ពេលគ្មាន AI, Google បកប្រែម្តងមួយឈុត មិនមែនម្តងមួយបន្ទាត់ទៀតទេ។",
-  "notes_en": "When the AI story translator cannot finish a video and Google fills in, the app now tells you how many lines and why. Press Translate again later to redo only those lines as a story. Without the AI, Google now translates a whole scene at a time instead of one line at a time.",
+  "notes_km": "ការកំណត់ថ្មី Settings → ល្បឿន: «ស្រាល» សម្រាប់កុំព្យូទ័រខ្សោយ — យឺតជាង តែមានស្ថិរភាពជាង ហើយគុណភាពវីដេអូដដែល។ «មធ្យម» សម្របតាមកុំព្យូទ័រដោយខ្លួនឯង។ កម្មវិធីលែងបិទខ្លួនឯងពេលអស់ memory ពេលស្ដាប់សំឡេង ហើយសំឡេងដែលបរាជ័យនឹងសាកម្តងទៀត មិនបន្សល់ជួរស្ងាត់។",
+  "notes_en": "New: Settings → Speed. Gentle is for a weak PC — slower, but steadier, and the video looks the same. Balanced fits itself to the PC. The app no longer gives up when memory runs out while listening, and a voice line that fails is tried again instead of being left silent.",
   "code": {
-    "url": "https://raw.githubusercontent.com/Nimithh/Tool-Translate-Updates/code/code-1.0.9.bin",
-    "sha256": "93783b7995177ca5bcdb742f6cd0df07c24f2afb68e29bb5fed45f18a4f6e58d",
-    "sig": "44c330dfd54b07e981f3fa419962c66231a0941fa22d067d318fccf96c2807d73f53245291da6e4cb531d73ce2214fc02dd5cdecacca02c5d3ea6c678e151e07",
-    "size": 924053,
+    "url": "https://raw.githubusercontent.com/Nimithh/Tool-Translate-Updates/code/code-1.0.9.1.bin",
+    "sha256": "dad0908952ceb12f3ab1be080c281ddc347212c2230a77b6add8c2e845305fea",
+    "sig": "d7c2328fa001e41c2366254f99bd756b1d55da5c5e684789c370aa658555fa3dddbce10b623318327b85fe7b3476bcfe3ad7f88bf9376fd37aa255dda813330d",
+    "size": 933760,
     "runtime": 3,
     "python": "3.11"
   },
