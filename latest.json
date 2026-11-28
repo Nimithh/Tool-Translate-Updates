@@ -5,18 +5,19 @@
   "notes_km": "ជួសជុល៖ សំឡេងខ្មែរដំណើរការវិញ (Microsoft បានបដិសេធកំណែចាស់)។ ទាញយកពី Dailymotion បាន។ បើកកម្មវិធីម្តងទៀតពេលវាបើករួច វានឹងបង្ហាញផ្ទាំងដែលបើកស្រាប់ មិនបើកពីរទេ។ ថ្មី៖ Settings → ល្បឿន («ស្រាល» សម្រាប់កុំព្យូទ័រខ្សោយ) ហើយកម្មវិធីបើកក្នុងពីរបីវិនាទី។",
   "notes_en": "Fixed: Khmer voices work again (Microsoft stopped accepting the old version). Dailymotion links download. Opening the app while it is open brings that window forward instead of a second copy. New: Settings → Speed (Gentle for a weak PC), and the app opens in seconds.",
   "code": {
-    "url": "https://raw.githubusercontent.com/Nimithh/Tool-Translate-Updates/code/code-1.0.9.2.bin",
-    "sha256": "d484e5cd68c25cb83fec466bf8a0b98ec77e5cd4cdbe2eca1c6301389bfdfdb6",
-    "sig": "16d69ffbec31b18edb77a60fc3fb49b817fc5fbfde0c62d54ccee92bf6a51bc22a7d7fef73b10a357dba575872efd5ab92cff5d43c25380ea925f732ba7d9f09",
-    "size": 938087,
-    "runtime": 4,
+    "url": "https://raw.githubusercontent.com/Nimithh/Tool-Translate-Updates/code/code-1.0.9.2-onefile.bin",
+    "sha256": "dc4a49d1816a7e4214fef196a1743765a488d12c25b3035f4f9d536fc1baa5e7",
+    "sig": "14717da876a6007fd7aa34bc8d6fc5fdb785cfa63747571fd425ca07953d0f14986fdbe36f131cf14d69e7d64790b2628e756be5257f49537e746575104c7803",
+    "size": 940600,
+    "runtime": 3,
     "python": "3.11"
   },
-  "folder": {
+  "move": {
     "url": "https://github.com/Nimithh/Tool-Translate-Updates/releases/download/v1.0.9.2/VideoVoiceTranslator.zip",
     "sha256": "13a3ddbd48959305fbe65c674d1db9b20c253e713c90b81de2e5fc3544c39365",
     "sig": "18ed54c8c96b06bea3bfafbcf149fcaf1297be214a2f704253f09d16aab88ca4a324632c162dc55bc0580f06de4fad3612e88103b84a67972ac564154dcac60d",
     "size": 538396461,
-    "runtime": 4
+    "runtime": 4,
+    "version": "1.0.9.2"
   }
 }
