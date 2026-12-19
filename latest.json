@@ -1,23 +1,30 @@
 {
-  "version": "1.0.9.2",
+  "version": "1.1.0",
   "minimum": "0",
   "contact": "@chhannnimith",
-  "notes_km": "ជួសជុល៖ សំឡេងខ្មែរដំណើរការវិញ (Microsoft បានបដិសេធកំណែចាស់)។ ទាញយកពី Dailymotion បាន។ បើកកម្មវិធីម្តងទៀតពេលវាបើករួច វានឹងបង្ហាញផ្ទាំងដែលបើកស្រាប់ មិនបើកពីរទេ។ ថ្មី៖ Settings → ល្បឿន («ស្រាល» សម្រាប់កុំព្យូទ័រខ្សោយ) ហើយកម្មវិធីបើកក្នុងពីរបីវិនាទី។",
-  "notes_en": "Fixed: Khmer voices work again (Microsoft stopped accepting the old version). Dailymotion links download. Opening the app while it is open brings that window forward instead of a second copy. New: Settings → Speed (Gentle for a weak PC), and the app opens in seconds.",
+  "notes_km": "ថ្មី៖ ខ្សែពេលវេលានៅក្រោមវីដេអូ ដូច CapCut (អក្សររឿង សំឡេង តន្ត្រី និងការរចនា នៅជួរដាច់ៗពីគ្នា អូសចុងអក្សររឿងដើម្បីប្ដូរពេល មានប៊ូតុងបង្រួម និងចាក់សោ)។ ប្រអប់រចនាមានឈ្មោះ (ព្រិល 1 អក្សរ 1) ហើយអាចប្ដូរឈ្មោះបាន។ ប៊ូតុង «រកសំឡេង» នៅក្រោមឃ្លា និងការព្រមាន ពេលកម្មវិធីមិនច្បាស់ថាជាសំឡេងប្រុស ឬស្រី។ «យកតែអក្សររឿង» (គ្មានសំឡេង) និង «ចម្លងទៅ AI» ដើម្បីបកប្រែជារឿងជាមួយ AI រួចបិទភ្ជាប់ចម្លើយមកវិញ។ ការពិនិត្យ «កុំព្យូទ័ររបស់អ្នក» ណែនាំការកំណត់ល្អបំផុតសម្រាប់កុំព្យូទ័រអ្នក។ ឡូហ្គោជាសញ្ញាទឹក (ថ្លា ផ្លាស់ទី ឬលេចម្ដងម្កាល)។ ជួសជុល៖ ការចាក់វីដេអូរលូនជាងមុនច្រើន ចុចឃ្លាថ្មី សំឡេងចាស់លែងនិយាយត្រួតគ្នា ចុចផ្អាក សំឡេងក៏ឈប់ដែរ វីដេអូវែងដែល «ទុកសំឡេងដើមពេលគ្មាននរណានិយាយ» លែងបរាជ័យ ហើយ «ធ្វើវីដេអូ» លែងអានអេក្រង់ឡើងវិញ ពេលអ្នកប្រើ SRT។",
+  "notes_en": "New: a timeline under the video like CapCut (subtitles, voices, music and design on their own rows; drag a subtitle's edge to change its time; Fold and Lock buttons). Design boxes have names (Blur 1, Text 1) and can be renamed. Detect Voice button under the lines, and a warning when the tool isn't sure if a voice is a man or a woman. Subtitles only (no voices) and Copy for AI, to translate the subtitles as a story with an AI, then paste the answer back. \"Your PC\" check suggests the best settings for your computer. Logo as a watermark (see-through, moving or repeating). Fixed: playing is much smoother, a clicked line no longer talks over the old one, pause stops the voice too, a long video with \"keep the original sound where nobody speaks\" no longer fails, and Make video no longer re-reads the screen when you used an SRT.",
   "code": {
-    "url": "https://raw.githubusercontent.com/Nimithh/Tool-Translate-Updates/code/code-1.0.9.2-onefile.bin",
-    "sha256": "dc4a49d1816a7e4214fef196a1743765a488d12c25b3035f4f9d536fc1baa5e7",
-    "sig": "14717da876a6007fd7aa34bc8d6fc5fdb785cfa63747571fd425ca07953d0f14986fdbe36f131cf14d69e7d64790b2628e756be5257f49537e746575104c7803",
-    "size": 940600,
-    "runtime": 3,
+    "url": "https://raw.githubusercontent.com/Nimithh/Tool-Translate-Updates/code/code-1.1.0.bin",
+    "sha256": "aff39c65d09fbc10cb4f3102d17dc6ef5eb6777b37e89b6147d5ed415052e9b5",
+    "sig": "67797bf7b2584cb39cd5253055b6e75d028af61180897d048ae81cffdf0c3f7e273372c3f0d1cc2495365240dab6712999657b16c2f270d688d7e426b957ed0b",
+    "size": 1241915,
+    "runtime": 5,
     "python": "3.11"
   },
   "move": {
-    "url": "https://github.com/Nimithh/Tool-Translate-Updates/releases/download/v1.0.9.2/VideoVoiceTranslator.zip",
-    "sha256": "13a3ddbd48959305fbe65c674d1db9b20c253e713c90b81de2e5fc3544c39365",
-    "sig": "18ed54c8c96b06bea3bfafbcf149fcaf1297be214a2f704253f09d16aab88ca4a324632c162dc55bc0580f06de4fad3612e88103b84a67972ac564154dcac60d",
-    "size": 538396461,
-    "runtime": 4,
-    "version": "1.0.9.2"
+    "url": "https://github.com/Nimithh/Tool-Translate-Updates/releases/download/v1.1.0/VideoVoiceTranslator.zip",
+    "sha256": "b43bdd3bd1e29b36873589b429ae894bb153e449b0108ef066f862a1cd113ea3",
+    "sig": "90f08f1eb22384350da65a85aaf26c23f33779ca32b3fd78a9d029c1dbfb99cd99dfdd08a0a70420103d9cd6d11608492ffd59cf0d6e413161ac270d6d754c00",
+    "size": 534859498,
+    "runtime": 5,
+    "version": "1.1.0"
+  },
+  "folder": {
+    "url": "https://github.com/Nimithh/Tool-Translate-Updates/releases/download/v1.1.0/VideoVoiceTranslator.zip",
+    "sha256": "b43bdd3bd1e29b36873589b429ae894bb153e449b0108ef066f862a1cd113ea3",
+    "sig": "90f08f1eb22384350da65a85aaf26c23f33779ca32b3fd78a9d029c1dbfb99cd99dfdd08a0a70420103d9cd6d11608492ffd59cf0d6e413161ac270d6d754c00",
+    "size": 534859498,
+    "runtime": 5
   }
 }
