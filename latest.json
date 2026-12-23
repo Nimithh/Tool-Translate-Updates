@@ -1,30 +1,30 @@
 {
-  "version": "1.1.0",
+  "version": "1.1.1",
   "minimum": "0",
   "contact": "@chhannnimith",
-  "notes_km": "ថ្មី៖ ខ្សែពេលវេលានៅក្រោមវីដេអូ ដូច CapCut (អក្សររឿង សំឡេង តន្ត្រី និងការរចនា នៅជួរដាច់ៗពីគ្នា អូសចុងអក្សររឿងដើម្បីប្ដូរពេល មានប៊ូតុងបង្រួម និងចាក់សោ)។ ប្រអប់រចនាមានឈ្មោះ (ព្រិល 1 អក្សរ 1) ហើយអាចប្ដូរឈ្មោះបាន។ ប៊ូតុង «រកសំឡេង» នៅក្រោមឃ្លា និងការព្រមាន ពេលកម្មវិធីមិនច្បាស់ថាជាសំឡេងប្រុស ឬស្រី។ «យកតែអក្សររឿង» (គ្មានសំឡេង) និង «ចម្លងទៅ AI» ដើម្បីបកប្រែជារឿងជាមួយ AI រួចបិទភ្ជាប់ចម្លើយមកវិញ។ ការពិនិត្យ «កុំព្យូទ័ររបស់អ្នក» ណែនាំការកំណត់ល្អបំផុតសម្រាប់កុំព្យូទ័រអ្នក។ ឡូហ្គោជាសញ្ញាទឹក (ថ្លា ផ្លាស់ទី ឬលេចម្ដងម្កាល)។ ជួសជុល៖ ការចាក់វីដេអូរលូនជាងមុនច្រើន ចុចឃ្លាថ្មី សំឡេងចាស់លែងនិយាយត្រួតគ្នា ចុចផ្អាក សំឡេងក៏ឈប់ដែរ វីដេអូវែងដែល «ទុកសំឡេងដើមពេលគ្មាននរណានិយាយ» លែងបរាជ័យ ហើយ «ធ្វើវីដេអូ» លែងអានអេក្រង់ឡើងវិញ ពេលអ្នកប្រើ SRT។",
-  "notes_en": "New: a timeline under the video like CapCut (subtitles, voices, music and design on their own rows; drag a subtitle's edge to change its time; Fold and Lock buttons). Design boxes have names (Blur 1, Text 1) and can be renamed. Detect Voice button under the lines, and a warning when the tool isn't sure if a voice is a man or a woman. Subtitles only (no voices) and Copy for AI, to translate the subtitles as a story with an AI, then paste the answer back. \"Your PC\" check suggests the best settings for your computer. Logo as a watermark (see-through, moving or repeating). Fixed: playing is much smoother, a clicked line no longer talks over the old one, pause stops the voice too, a long video with \"keep the original sound where nobody speaks\" no longer fails, and Make video no longer re-reads the screen when you used an SRT.",
+  "notes_km": "",
+  "notes_en": "New: a simpler and faster way to translate a drama. Import many episodes and join them on the timeline. Scan reads Chinese subtitles on the video faster and more correctly. Fix SRT corrects Chinese lines, or checks your Khmer for wrong words and lines that are too long. Voices: choose Woman or Man for a few lines and the tool does the rest. Copy for AI gives a better story translation. Make Video lets you choose the size, quality and speed, and shows the file size first. New Home page with pictures of your projects. Fixed: many bugs, less freezing, and the tool now shows its progress right away. No API key needed. This update is about 550 MB, one time only.",
   "code": {
-    "url": "https://raw.githubusercontent.com/Nimithh/Tool-Translate-Updates/code/code-1.1.0.bin",
-    "sha256": "aff39c65d09fbc10cb4f3102d17dc6ef5eb6777b37e89b6147d5ed415052e9b5",
-    "sig": "67797bf7b2584cb39cd5253055b6e75d028af61180897d048ae81cffdf0c3f7e273372c3f0d1cc2495365240dab6712999657b16c2f270d688d7e426b957ed0b",
-    "size": 1241915,
-    "runtime": 5,
+    "url": "https://raw.githubusercontent.com/Nimithh/Tool-Translate-Updates/code/code-1.1.1.bin",
+    "sha256": "77999957d85cfbbc3cd71d2a92aeef36162ddb3bb025fff58626641d2fdfaaef",
+    "sig": "bd16c6cbd273b14733949095b13898f862c55c5b089fe1a7946a3f02bbf083223f0f8ffcbb21dd15221678a6ccd96732f5645584ae57fc63c6eadc5c3fd9ed02",
+    "size": 1709252,
+    "runtime": 6,
     "python": "3.11"
   },
   "move": {
-    "url": "https://github.com/Nimithh/Tool-Translate-Updates/releases/download/v1.1.0/VideoVoiceTranslator.zip",
-    "sha256": "b43bdd3bd1e29b36873589b429ae894bb153e449b0108ef066f862a1cd113ea3",
-    "sig": "90f08f1eb22384350da65a85aaf26c23f33779ca32b3fd78a9d029c1dbfb99cd99dfdd08a0a70420103d9cd6d11608492ffd59cf0d6e413161ac270d6d754c00",
-    "size": 534859498,
-    "runtime": 5,
-    "version": "1.1.0"
+    "url": "https://github.com/Nimithh/Tool-Translate-Updates/releases/download/v1.1.1/VideoVoiceTranslator.zip",
+    "sha256": "b17578d3c1b9d8a11b88ea0d1e3531623c210a9136f5c350469ae555ec3079a2",
+    "sig": "5360a9837020600f5a547341f8be99b187c7a43722570d489de124b5a50336bfa0ee613a2bb638d6920abc36726f1770bf8853f9a62757b2698b5159d3963f0f",
+    "size": 550141375,
+    "runtime": 6,
+    "version": "1.1.1"
   },
   "folder": {
-    "url": "https://github.com/Nimithh/Tool-Translate-Updates/releases/download/v1.1.0/VideoVoiceTranslator.zip",
-    "sha256": "b43bdd3bd1e29b36873589b429ae894bb153e449b0108ef066f862a1cd113ea3",
-    "sig": "90f08f1eb22384350da65a85aaf26c23f33779ca32b3fd78a9d029c1dbfb99cd99dfdd08a0a70420103d9cd6d11608492ffd59cf0d6e413161ac270d6d754c00",
-    "size": 534859498,
-    "runtime": 5
+    "url": "https://github.com/Nimithh/Tool-Translate-Updates/releases/download/v1.1.1/VideoVoiceTranslator.zip",
+    "sha256": "b17578d3c1b9d8a11b88ea0d1e3531623c210a9136f5c350469ae555ec3079a2",
+    "sig": "5360a9837020600f5a547341f8be99b187c7a43722570d489de124b5a50336bfa0ee613a2bb638d6920abc36726f1770bf8853f9a62757b2698b5159d3963f0f",
+    "size": 550141375,
+    "runtime": 6
   }
 }
